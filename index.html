@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+
+    <style>
+
+
+
+    html,
+    body {
+      
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+
+      background: #000;
+      font-family: "Bodoni Moda SC","Pixelify Sans";
+      font-size: 14px;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <style>
+    .swiper2 {
+      width: 85%;
+      height: 100%;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .estrelas{
+      position: absolute;
+      background-size: cover;
+      background-position: center;
+
+      z-index: 0;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+    }
+    .PE{
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      margin-bottom: 8%;
+      z-index: 1;
+      font-family: "Pixelify Sans";
+      color: rgb(219, 51, 51);
+    }
+
+    .intro{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #000;
+      width: 100%;
+      height: 100%;
+    }
+    .intro .introducao h1{
+      position: relative;
+      z-index: 1;
+      color: rgb(219, 51, 51);
+      font-size: 10em;
+      margin-bottom: -.5em;
+    }
+    .intro .introducao h3{
+      position: relative;
+      z-index: 1;
+      font-family: "Pixelify Sans";
+      font-size: 2em;
+      margin-bottom: 5em;
+    }
+
+
+    .redes{
+      margin-left: 5em;
+      margin-top: -2em;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      
+    }
+    .redes ul li i{
+      width: 50%;
+    }
+    ul{
+      margin-right: 3em;
+      display: flex;
+      flex-direction: column;
+      list-style: none;
+      align-items: center;
+    }
+
+    ul li a{
+      font-size: 3em;
+      text-decoration: none;
+    }
+    ul li {
+      width: 50em;
+      margin: 1em;
+    }
+    .wpp{
+      color: #fdfdfd;
+      background-color: #1da729;
+      margin-bottom: 1em;
+      border-radius: 3%;
+    }
+    .insta{
+      color: #ffffff;
+      background-color: #c51e93;
+      border-radius: 5%;
+    }
+
+    .foto{
+      position: relative;
+      z-index: 1;
+      margin-left: 2em;
+      height: 30em;
+      width: 30em;
+    }
+    .foto img{
+      border-radius: 90%;
+      background-color: rgb(219, 51, 51);;
+    }
+
+
+
+
+
+
+    .sobreMim{
+      background-color: #1b1a1a;
+      display: flex;
+      width: 100%;
+      height: 100%;
+      justify-content: space-around;
+      align-items: center;
+
+    }
+
+    .sobreMim .foto2{
+      height: 30em;
+      width: 30em;
+    }
+
+    .sobreMim .foto2 img{
+      border-radius: 90%;
+      background-color: rgb(219, 51, 51);
+      transform: scaleX(-1);
+    }
+
+
+    .texto1{
+      color: rgb(219, 51, 51);
+      font-size: 3em;
+    }
+
+    .texto2{
+      font-family: "Pixelify Sans";
+      display: flex;
+      flex-wrap: wrap;
+      width: 50em;
+    }
+
+    .bottom{
+      background-color: #000;
+      height: 100%;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+    }
+    .bottom .chamada {
+      display: flex;
+    }
+    .bottom .chamada h1{
+      font-size: 3em;
+      padding: 1em;
+      border-right: 2px solid gold;
+
+    }
+    .conteudo{
+      display: flex;
+      flex-direction: column;
+      width: 30%;
+    }
+
+
+    .wpp2 ul{
+      background-color: #1da729;
+      border-radius: 5%;
+    }
+    .wpp2 ul li a{
+      margin-right: 5em;
+      color: #fdfdfd;
+    }
+    .wpp2 ul li a i{
+      width: 100%;
+      height: 100%;
+    } 
+
+    .instagram2 ul{
+      background-color: #c51e93;
+      border-radius: 5%;
+    }  
+    .instagram2 ul li a i{
+      width: 100%;
+      height: 100%;
+    } 
+    .instagram2 ul li a{
+      margin-right: 5em;
+      color: #fdfdfd;
+    }
+
+
+
+
+
+  </style>
+
+
+
+
+
+    
+
+
+
+
+
+
+  <style>
+
+
+   @media (max-width: 1572px) {
+      .intro .introducao{
+        width: 60%;
+      }
+      .intro .introducao h1{
+        font-size: 4em;
+      }
+      .intro .foto {
+        margin-right: 1em;
+        width: 50em;
+      }
+      .intro .foto img{
+        height: auto; 
+        width: 60%; 
+      }
+      .sobreMim{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .sobreMim .texto1{
+        font-size: 1em;
+        width: 100%;
+      }
+      .sobreMim .texto2{
+        width: 70%;
+        font-size:0.8em;
+        margin-left: 15%;
+      }
+      .sobreMim .foto2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 50%;
+      }
+      .sobreMim .foto2 img{
+        
+        height: 100%;
+        width: 70%;
+      }
+
+
+      .bottom .conteudo {
+        width: 50%;
+        margin: 4%;
+      }
+      .bottom .conteudo .wpp2 ul li a{
+        font-size: 2em;
+      }
+      .bottom .conteudo .wpp2 ul{
+        width: 100%;
+      }
+      .bottom .conteudo .instagram2 ul li a{
+        font-size: 2em;
+      }
+      .bottom .conteudo .instagram2 ul{
+        width: 100%;
+      }
+
+
+
+
+
+  }
+   @media (min-width: 360px) and (max-width: 822px){
+      .intro .introducao{
+        width: auto;
+      }
+      .intro .introducao h1{
+        font-size: 2em;
+      }
+      .intro .introducao h3{
+        font-size: 1em;
+        
+      }
+
+      .redes{
+        width: 10%;
+        margin-left: 48%;
+      }
+      .wpp{
+        font-size: 2em;
+        margin-right: 1em;
+
+      }
+      .insta{
+        font-size: 2em;
+        margin-right: 1em;
+      }
+
+
+      .intro .foto {
+        display: none;
+        margin-right: 1em;
+        width: 50em;
+      }
+      .intro .foto img{
+        height: auto; 
+        width: 60%; 
+      }
+      .sobreMim{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .sobreMim .texto1{
+        font-size: 1em;
+      }
+      .sobreMim .texto2{
+        margin-bottom: 40%;
+        font-size: 0.4em;
+      }
+      .sobreMim .foto2{
+        margin-top: 1em;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 50%;
+      }
+      .sobreMim .foto2 img{
+        
+        height: 70%;
+        width: 50%;
+      }
+
+
+      .swiper2 .swiper-wrapper .swiper-slide img{
+        width: 100%;
+        transform: scale(1.2);
+        margin-bottom: 5em;
+      }
+
+      .bottom{
+        display: flex;
+        flex-direction: column;
+      }
+      .bottom .chamada h1{
+        font-size: 1em;
+      }
+
+      .bottom .conteudo {
+        width: 80%;
+        margin-right: 7%;
+      }
+      .bottom .conteudo .wpp2 ul li a{
+        font-size: 2em;
+      }
+      .bottom .conteudo .wpp2 ul{
+        width: 100%;
+      }
+      .bottom .conteudo .instagram2 ul li a{
+        font-size: 2em;
+      }
+      .bottom .conteudo .instagram2 ul{
+        width: 100%;
+      }
+
+
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body>
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+
+
+
+
+
+      <div class="swiper-slide">
+        <div class="intro">
+            <div class="introducao">
+              
+                <h1>PORTFÓLIO</h1>
+                <h3>Desenvolvedor Web</h3>
+                <div class="redes">
+                    <ul>
+                        <li><a class="wpp" href="https://wa.me/5587998186676"><i class="fa-brands fa-whatsapp">WHATSAPP</i></a></li>
+                        <li ><a class="insta" href="https://www.instagram.com/lucaas_rodr/"><i class="fa-brands fa-instagram">INSTAGRAM</i></a></li>
+                    </ul>
+                </div>
+           </div> 
+
+
+
+
+
+            <div class="foto">
+                <img src="imgs\eu olhando pra cima de terno.png" alt="">
+            </div>
+
+          </div>
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="swiper-slide">
+
+        <div class="sobreMim">
+            <div class="foto2">
+                <img src="imgs\eu olhando pra cima de terno.png" alt="">
+            </div>
+
+            <div class="texto">
+                <div class="texto1"><h1>QUEM SOU EU?</h1></div>
+                <div class="texto2">
+                    <h2>Me chamo Lucas, trabalho na área a Cinco anos desenvolvendo sistemas customizados, tanto web como desktop. Lido com diversos tipos de linguagens de programação, abordagens diferentes e customizadas para benefício do cliente estudado caso a caso, tudo sempre feito a mão. Atualmente, sou formando em Ciências da computação e Análise e desenvolvimento de sistemas.</h2>
+                    <h2></h2>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+      <div class="swiper-slide">
+        <div class="swiper2 mySwiper2" >
+              <h2 class="PE">PROJETOS ENTREGUES</h2>
+              <div class="swiper-wrapper">
+                  <div class="swiper-slide"><img src="imgs\ODONTO NOVAES.png" alt="" style=" width: 90%; height: auto; object-fit: contain; margin-bottom: 20%;"> </div>
+                  <div class="swiper-slide"><img src="imgs\Sorriso e Cuidado.png" alt=""  style=" width: 90%; height: auto; object-fit: contain; margin-bottom: 20%;">  ></div>
+                  <div class="swiper-slide"><img src="imgs\Tasty food restaurant.png" alt=""  style=" width: 90%; height: auto; object-fit: contain; margin-bottom: 20%"> ></div>
+              </div>
+
+            <div class="swiper-pagination2"></div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="swiper-slide">
+        <DIV class="bottom">
+            <div class="chamada">
+              <h1>VAMOS TRABALHAR <br> JUNTOS EM SEU <br> PROJETO</h1>
+            </div>
+          <div class="conteudo">
+
+            
+            <div class="wpp2">
+              <ul>
+                <li><a href="https://wa.me/5587998186676"><i class="fa-brands fa-whatsapp">WHATSAPP</i></a></li>
+
+              </ul>
+
+            </div>
+
+
+
+            <div class="instagram2">
+              <ul>
+                <li><a href="https://www.instagram.com/lucaas_rodr/"><i class="fa-brands fa-instagram">INSTAGRAM</i></a></li>
+
+              </ul>
+              
+            </div>
+          </div>
+      </DIV>
+
+
+
+
+
+
+
+
+      </div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      direction: "vertical",
+      slidesPerView: 1,
+      spaceBetween: 30,
+      mousewheel: true,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Initialize Swiper -->
+<script>
+  var swiper2 = new Swiper(".mySwiper2", {
+    spaceBetween: 30,
+    centeredSlides: true,
+
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+
+    pagination: {
+      el: ".mySwiper2 .swiper-pagination2",
+      clickable: true,
+    },
+
+    navigation: {
+      nextEl: ".mySwiper2 .swiper-button-next",
+      prevEl: ".mySwiper2 .swiper-button-prev",
+    },
+  });
+
+  
+</script>
+
+
+    
+</body>
+</html>
